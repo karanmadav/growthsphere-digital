@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sparkling-hall-64c0.karanmadav123.workers.dev/sitemap.xml

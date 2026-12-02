@@ -1,0 +1,19 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+
+  <defs>
+    <linearGradient id="blueGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#48A0FF"></stop>
+      <stop offset="100%" stop-color="#126BFF"></stop>
+    </linearGradient>
+  </defs>
+
+  <rect width="100" height="100" rx="22" fill="#080B14"></rect>
+
+  <rect x="3" y="3" width="94" height="94" rx="19" fill="none" stroke="#126BFF" stroke-width="2"></rect>
+
+  <text x="50" y="63" text-anchor="middle" font-family="Arial, sans-serif" font-size="37" font-weight="800" letter-spacing="-3" fill="#FFFFFF">GS</text>
+
+  <path d="M66 25 L78 25 L78 37" fill="none" stroke="url(#blueGradient)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"></path>
+
+</svg>
